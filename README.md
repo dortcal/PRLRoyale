@@ -9,7 +9,7 @@ Se juega abriendo `index.html` o desde GitHub Pages.
 
 ## Licencia
 
-© 2026 David · Diseñado por LPP.
+© 2026 David · Diseñado por David OZC.
 
 [![CC BY-NC-ND 4.0](assets/by-nc-nd.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es)
 
